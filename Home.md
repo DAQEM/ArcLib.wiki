@@ -8,6 +8,7 @@ In this wiki, you find information on what Arc Lib is and how you can use it in 
 
 Arc Lib is a Minecraft mod library that uses Minecraft datapacks to convert JSON Actions, Rewards and Conditions to code.
 
+---
 ### What is an Action?
 
 TLDR: An action is equivalent to an event.
@@ -18,10 +19,14 @@ Actions can have multiple Conditions and Rewards.
 
 The full list of Actions can be found here: [All Actions](https://daqem.com)
 
+---
 ### What is a Condition?
 
 The full list of Condions can be found here: [All Conditions](https://daqem.com)
 
+---
 ### What is a Reward?
 
 The full list of Rewards can be found here: [All Rewards](https://daqem.com)
+
+---
