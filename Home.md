@@ -35,6 +35,12 @@ The full list of Conditions can be found here: [All Conditions](https://github.c
 
 **TLDR**: A reward (like item, effect or exp) for executing the action and passing the conditions.
 
+Rewards are given to a player when a player fires an actions and all of the conditions of the action are met.
+
+Examples of rewards are: items, potions effects, the removal of potion effects, or experience points.
+
+Rewards can have a positive or negative effect on the player depending on the reward.
+
 The full list of Rewards can be found here: [All Rewards](https://github.com/DAQEM/ArcLib/wiki/Rewards#all-rewards)
 
 ---
