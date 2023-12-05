@@ -22,11 +22,11 @@ The full list of Actions can be found here: [All Actions](https://github.com/DAQ
 ---
 # What is a Condition?
 
-The full list of Condions can be found here: [All Conditions](https://daqem.com)
+The full list of Condions can be found here: [All Conditions](https://github.com/DAQEM/ArcLib/wiki/Conditions#all-conditions)
 
 ---
 # What is a Reward?
 
-The full list of Rewards can be found here: [All Rewards](https://daqem.com)
+The full list of Rewards can be found here: [All Rewards](https://github.com/DAQEM/ArcLib/wiki/Rewards#all-rewards)
 
 ---
