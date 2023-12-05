@@ -22,10 +22,14 @@ The full list of Actions can be found here: [All Actions](https://github.com/DAQ
 ---
 # What is a Condition?
 
-The full list of Condions can be found here: [All Conditions](https://github.com/DAQEM/ArcLib/wiki/Conditions#all-conditions)
+TLDR; A way to filter whether a reward should be given.
+
+The full list of Conditions can be found here: [All Conditions](https://github.com/DAQEM/ArcLib/wiki/Conditions#all-conditions)
 
 ---
 # What is a Reward?
+
+TLDR; A reward (like item, effect or exp) for executing the action and passing the conditions.
 
 The full list of Rewards can be found here: [All Rewards](https://github.com/DAQEM/ArcLib/wiki/Rewards#all-rewards)
 
