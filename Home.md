@@ -17,7 +17,7 @@ Actions are fired every time something happens. Take the `arc:on_break_block` fo
 
 Actions can have multiple Conditions and Rewards.
 
-The full list of Actions can be found here: [All Actions](https://daqem.com)
+The full list of Actions can be found here: [All Actions](https://github.com/DAQEM/ArcLib/wiki/Actions#all-actions)
 
 ---
 # What is a Condition?
